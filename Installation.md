@@ -5,7 +5,7 @@ This is the time u need to install AMF+ from a clear OS.
 **Requirement**
 What you need before: 
 
-*Install apache webserver 2.0.x or 2.2.x or newer (downloadable from http://httpd.apache.org)
+*Install apache webserver 2.0.x, 2.2.x or newer (downloadable from http://httpd.apache.org)
 
 For install you need to have in your machine curl library (downloadable from https://curl.haxx.se/download.html) , here you can found how to install it:
 
