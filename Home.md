@@ -6,7 +6,7 @@ The apache module detects the mobile devices and passes the capabilities on to t
 
 The last official version of AMF+ is v1.3.2.2 the [http://www.apachemobilefilter.org/download/ download] version are available at the usual places.
 
-Here is place the [[https://github.com/ifuschini/AMFPlus/blob/master/CHANGE|CHANGE]] file
+Here is place the [CHANGE|https://github.com/ifuschini/AMFPlus/blob/master/CHANGE] file
 
 **Official site**
 The official site of AMF is: http://www.apachemobilefilter.org
