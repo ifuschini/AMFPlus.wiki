@@ -34,7 +34,7 @@ At the start AMF download the files configuration from Apache Mobile Filter offi
 </IfModule>
 </pre>
 
-==Download repository through proxy==
+# Download repository through proxy
 
 If your server is behind a proxy set this configuration:
 
@@ -120,11 +120,11 @@ AMF_BROWSER_TYPE (from 1.3.2)
 
 AMF_BROWSER_VERSION (from 1.3.2)
 
-AMF_CH_UA (from 1.4.0)
+AMF_CH_UA (from 1.5.0)
 
-AMF_CH_UA_ARCH (from 1.4.0)
+AMF_CH_UA_ARCH (from 1.5.0)
 
-AMF_CH_UA_MODEL (from 1.4.0)
+AMF_CH_UA_MODEL (from 1.5.0)
 
 AMF_CH_UA_PLATFORM (from 1.4.0)
 
