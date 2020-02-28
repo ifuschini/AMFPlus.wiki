@@ -120,6 +120,16 @@ AMF_BROWSER_TYPE (from 1.3.2)
 
 AMF_BROWSER_VERSION (from 1.3.2)
 
+AMF_CH_UA (from 1.4.0)
+
+AMF_CH_UA_ARCH (from 1.4.0)
+
+AMF_CH_UA_MODEL (from 1.4.0)
+
+AMF_CH_UA_PLATFORM (from 1.4.0)
+
+AMF_CH_UA_MOBILE (from 1.4.0)
+
 ==It's possible to use AMF+ with mod_rewrite  ?==
 
 Yes it's possible below a tipical example of how to use it:
