@@ -1,4 +1,4 @@
-# ==Overview==
+# Overview
 
 The mod_amf is a C  version of AMFLiteDetection and is the fastest way to detect mobile devices. 
 
@@ -9,7 +9,7 @@ The modules does this three steps:
 *load data additinal parameter from apachemobilefilter.org online service (isfree)
 *could be manage to force mobile device to full browser layout.
 
-==mod_amf==
+# mod_amf
 
 The first step is to define the AMFHome this is important for AMF because in this directory the AMF store all file .
 
@@ -66,13 +66,13 @@ if you want to force some device (for example tablet) to be able to access to de
 
 NOTE: AMFProxy,AMFProxyUsr,AMFProxyPwd must be setted before AMFDownloadParam directive
 
-==Apache configured as Worker ==
+# Apache configured as Worker
 
 If your apache is configured as worker is suggested to switch off AMFLog:
 
 AMFLog off
 
-==Disable verbose mode==
+# Disable verbose mode
 
 With AMF Log directive it's possible to disable verbose mode default is on:
 
@@ -80,7 +80,7 @@ With AMF Log directive it's possible to disable verbose mode default is on:
 AMFLog off
 </pre>
 
-==Desktop Force==
+# Desktop Force
 
 In this mode in your site you can make a simple link like this:
 
@@ -92,7 +92,7 @@ in this mode the AMF+ add the new environment variable FORCE_TO_DESKTOP
 setted with "true" value.
 
 
-==Which info AMF+ give to you ?==
+# Which info AMF+ give to you ?
 
 There are few but important info that AMF+ give as environment variable:
 
@@ -130,7 +130,7 @@ AMF_CH_UA_PLATFORM (from 1.4.0)
 
 AMF_CH_UA_MOBILE (from 1.4.0)
 
-==It's possible to use AMF+ with mod_rewrite  ?==
+# It's possible to use AMF+ with mod_rewrite  ?
 
 Yes it's possible below a tipical example of how to use it:
 
@@ -143,7 +143,7 @@ RewriteRule (.*) "https://mobile.site.com" [R=301,L,NE]
 
 in this case you redirect all mobile devices except tablet, and also you can manage the case if some mobile user want to see the desktop version  of your site.
 
-==AMF directive==
+# AMF directive
 
 AMFHome
 
@@ -173,7 +173,7 @@ AMFProduction
 
 AMFProxyPwd
 
-==How can I retrieve the values of the capabilities ?==
+# How can I retrieve the values of the capabilities ?
 
 Retrieve the AMF capabilities value is very simple, all the informations are setting into the Apache Environment as AMF_<uppercase AMF capabilities name> for example:
 
